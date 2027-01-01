@@ -1,126 +1,79 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Thumblet — Small games. One thumb.</title>
-<meta name="description" content="Thumblet is a feed of small puzzle and arcade games. Swipe to find one, tap to play, swipe again for the next. Games are added, updated and removed over time. Ages 13+.">
-<link rel="icon" href="assets/logo.png">
-<link rel="stylesheet" href="style.css">
-<meta property="og:type" content="website"><meta property="og:title" content="Thumblet — Small games. One thumb.">
-<meta property="og:description" content="A feed of small puzzle and arcade games. Swipe to find one, tap to play, swipe again for the next. Ages 13+.">
-<meta property="og:image" content="assets/feed-bumblewheel.webp"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0d1018"><link rel="manifest" href="manifest.webmanifest">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thumblet — Small games. One thumb.</title><meta name="description" content="Thumblet is a feed of small puzzle and arcade games. Swipe to find one, tap to play, swipe again for the next. Games are added, updated and removed over time. Ages 13+.">
+<meta property="og:type" content="website"><meta property="og:title" content="Thumblet — Small games. One thumb."><meta property="og:description" content="A feed of small puzzle and arcade games. Swipe to find one, tap to play, swipe again for the next. Ages 13+."><meta property="og:image" content="assets/feed-bumblewheel.webp"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0d12"><link rel="manifest" href="manifest.webmanifest">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Thumblet","applicationCategory":"GameApplication","operatingSystem":"iOS, Android","description":"A feed of small puzzle and arcade games. Swipe to find one, tap to play, swipe again for the next."}</script>
-</head>
-<body>
-<a class="skip" href="#games">Skip to games</a><div class="progress" id="progress" aria-hidden="true"></div>
-<header class="nav">
-  <a class="brand" href="index.html"><img src="assets/logo.png" alt="">Thumblet</a>
-  <nav aria-label="Main">
-    <a href="#games">Games</a><a href="#how">How it works</a><a href="#features">Features</a><a href="#faq">FAQ</a>
-    <a class="nav-cta" href="help.html">Help</a>
-  </nav>
-</header>
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#games">Skip to games</a>
+<header class="hero"><div class="wall" aria-hidden="true">
+<img src="assets/covers/topplesaur.webp" alt=""><img src="assets/covers/gulpfield.webp" alt=""><img src="assets/covers/whirldrop.webp" alt=""><img src="assets/covers/angloris.webp" alt=""><img src="assets/covers/hanowl.webp" alt=""><img src="assets/covers/bentobble.webp" alt=""><img src="assets/covers/nebula-weave.webp" alt="">
+<img src="assets/covers/gulpfield.webp" alt=""><img src="assets/covers/hanowl.webp" alt=""><img src="assets/covers/nebula-weave.webp" alt=""><img src="assets/covers/topplesaur.webp" alt=""><img src="assets/covers/bentobble.webp" alt=""><img src="assets/covers/whirldrop.webp" alt=""><img src="assets/covers/angloris.webp" alt="">
+</div><div class="shade"></div><div class="aurora"></div>
+<nav><a class="brand" href="index.html"><img src="assets/logo.png" alt="">Thumblet</a>
+<div class="links"><a href="#games">Games</a><a href="#how">How it works</a><a href="#features">Features</a><a href="#faq">FAQ</a><a class="help" href="help.html">Help</a></div></nav>
+<div class="wrap hero-grid"><div>
+<span class="eyebrow"><i></i>Mini games, one feed · Ages 13+</span>
+<h1>Small games.<br><span class="grad">One thumb.</span></h1>
+<p class="sub">Thumblet is a feed of small puzzle and arcade games, each with its own world. Swipe to discover a game and tap to play. Games are added, updated and removed over time.</p>
+<div class="cta"><a class="p" href="#games">Explore the games</a><a class="s" href="#how">See how it works</a></div>
+<div class="ticks"><span><b>✓</b> Tap to play</span><span><b>✓</b> Download favourites for offline</span><span><b>✓</b> Every game, its own look</span></div>
+<p class="soon">In development — coming soon.</p>
+</div>
+<div class="stage"><img class="float f1" src="assets/covers/bentobble.webp" alt="">
+<div class="phone"><img src="assets/feed-bumblewheel.webp" alt="Thumblet Feed showing Bumblewheel"></div>
+<img class="float f2" src="assets/covers/nebula-weave.webp" alt=""></div>
+</div></header>
 
-<main>
-<section class="hero">
-  <div class="aurora" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="grid-fade"></span></div>
-  <div class="hero-inner">
-    <div class="hero-copy">
-      <p class="eyebrow"><span class="dot"></span> Mini games, one feed &nbsp;·&nbsp; Ages 13+</p>
-      <h1>Small games.<br><span class="grad">One thumb.</span></h1>
-      <p class="lede">Thumblet is a feed of small puzzle and arcade games. Swipe to discover a game and tap to play. Thumblet gets upcoming games ready as you browse, and games are added, updated and removed over time.</p>
-      <div class="hero-actions">
-        <a class="btn primary" href="#games">Explore the games</a>
-        <a class="btn ghost" href="#how">See how it works</a>
-      </div>
-      <ul class="hero-points">
-        <li>Tap to play</li><li>Download favourites for offline</li><li>Every game, its own look</li>
-      </ul>
-      <p class="soon">In development — coming soon.</p>
-    </div>
-    <div class="hero-visual" aria-hidden="true">
-      <img class="float f1" src="assets/covers/topplesaur.webp" alt="">
-      <img class="float f2" src="assets/covers/gulpfield.webp" alt="">
-      <img class="float f3" src="assets/covers/angloris.webp" alt="">
-      <img class="float f4" src="assets/covers/nebula-weave.webp" alt="">
-      <div class="phone"><img src="assets/feed-bumblewheel.webp" alt=""></div>
-      <div class="chip c1">♥ Like</div><div class="chip c2">⬇ Download</div><div class="chip c3">Tap to play</div>
-    </div>
-  </div>
-  <div class="marquee" aria-hidden="true"><div class="track" id="marquee-track"></div></div>
-</section>
+<section id="games"><div class="wrap">
+<p class="kicker">Now in the feed</p><h2>One feed.<br>More to discover.</h2>
+<p class="lead">Save the games you love to find them again. Download them to keep playing offline, with an occasional online check.</p>
+<div class="grid">
+<figure><img src="assets/covers/topplesaur.webp" alt="Topplesaur"><figcaption>Topplesaur<small>Stack, balance, don't topple</small></figcaption></figure>
+<figure><img src="assets/covers/gulpfield.webp" alt="Gulpfield"><figcaption>Gulpfield<small>A very hungry little world</small></figcaption></figure>
+<figure><img src="assets/covers/whirldrop.webp" alt="Whirldrop"><figcaption>Whirldrop<small>Spin, drop, land it right</small></figcaption></figure>
+<figure><img src="assets/covers/angloris.webp" alt="Angloris"><figcaption>Angloris<small>Angles with attitude</small></figcaption></figure>
+<figure><img src="assets/covers/hanowl.webp" alt="Hanowl"><figcaption>Hanowl<small>A wise little night game</small></figcaption></figure>
+<figure><img src="assets/covers/bentobble.webp" alt="Bentobble"><figcaption>Bentobble<small>Wobble your way through</small></figcaption></figure>
+<figure><img src="assets/covers/nebula-weave.webp" alt="Nebula Weave"><figcaption>Nebula Weave<small>Weave through the stars</small></figcaption></figure>
+<figure><img src="assets/covers/pairfuse.svg" alt="Pairfuse"><figcaption>Pairfuse<small>Pair up, fuse, clear</small></figcaption></figure>
+</div></div></section>
 
-<section class="strip">
-  <div><strong>One thumb</strong><span>Built for one-handed play</span></div>
-  <div><strong>Quick rounds</strong><span>Short games, easy to finish</span></div>
-  <div><strong>Growing</strong><span>Games are added, updated and removed over time</span></div>
-  <div><strong>13+</strong><span>Made for teens and adults</span></div>
-</section>
+<section class="how" id="how"><div class="wrap">
+<p class="kicker">How it works</p><h2>Swipe. Tap. Play.</h2>
+<div class="steps">
+<div class="step"><p class="n">01 — SWIPE</p><h3>Discover in the feed</h3><p>Games flow past like a feed. Thumblet gets upcoming games ready as you browse, so the next one is close at hand.</p></div>
+<div class="step"><p class="n">02 — TAP</p><h3>Play in one tap</h3><p>Tap a game and you're in. Quick rounds, personal bests and medals worth chasing — built for the moments in between.</p></div>
+<div class="step"><p class="n">03 — KEEP</p><h3>Save &amp; download</h3><p>Save bookmarks a game in your library. Download stores it on your device for offline play.</p></div>
+</div></div></section>
 
-<section id="games" class="section">
-  <p class="kicker reveal">The collection</p>
-  <h2 class="reveal">What will you play next?</h2>
-  <p class="sub reveal">Every game has its own world, colours and feel — never one uniform look. Here is a taste of what is inside.</p>
-  <div class="covers reveal" id="cover-grid"></div>
-  <p class="note reveal">And many more waiting in the feed. Games are added, updated and refreshed over time.</p>
-</section>
+<section id="features"><div class="wrap">
+<p class="kicker">Features</p><h2>Made for one thumb.</h2>
+<div class="bento">
+<div class="card"><h3>No account to start</h3><p>Play as a guest right away. Your personal bests and progress stay on your phone.</p></div>
+<div class="card"><h3>Every game, its own world</h3><p>No two games look alike — each has its own theme, colours and feel.</p></div>
+<div class="card"><h3>Offline favourites</h3><p>Downloaded games play offline. Connect from time to time for the occasional online check.</p></div>
+<div class="card"><h3>Search &amp; library</h3><p>Find games fast, and keep your saved and downloaded games in one place.</p></div>
+<div class="card"><h3>Light, dark, system</h3><p>Thumblet follows your phone's appearance, or pick the look you like.</p></div>
+<div class="card"><h3>Ages 13+</h3><p>Made for players 13 and up, with quick rounds that fit a spare minute.</p></div>
+</div></div></section>
 
-<section id="how" class="section alt">
-  <p class="kicker reveal">How it works</p>
-  <h2 class="reveal">Swipe. Tap. Play.</h2>
-  <div class="steps">
-    <article class="step reveal"><span class="num">1</span><h3>Swipe the feed</h3><p>Games come to you one at a time, full screen. Like the look of one? Stop there. Not for you? One swipe and the next game is already waiting.</p></article>
-    <article class="step reveal"><span class="num">2</span><h3>Tap to play</h3><p>Tap to play straight from the feed, without installing a separate app for every game. Short rounds that fit a coffee break, a bus ride, or one more try before bed.</p></article>
-    <article class="step reveal"><span class="num">3</span><h3>Save &amp; download</h3><p>Save a game to find it again in your library. Built-in games work offline. Downloaded games occasionally need an internet check.</p></article>
-  </div>
-</section>
+<section id="faq" style="padding-top:20px"><div class="wrap">
+<p class="kicker">FAQ</p><h2>Questions, answered.</h2>
+<div class="faq">
+<details open><summary>What is the difference between Save and Download?</summary><p>Save bookmarks a game so you can find it again. Download stores it on your device so you can play it offline.</p></details>
+<details><summary>Do downloaded games work offline?</summary><p>Yes. The app needs an occasional online check, so connect to the internet from time to time.</p></details>
+<details><summary>Do I need an account?</summary><p>No. You can play as a guest. Your personal bests are kept on your phone.</p></details>
+<details><summary>When can I play?</summary><p>Thumblet is in development and coming soon. Email us and we'll keep you posted.</p></details>
+</div></div></section>
 
-<section id="features" class="section">
-  <p class="kicker reveal">Inside Thumblet</p>
-  <h2 class="reveal">Small games, serious polish</h2>
-  <div class="bento">
-    <article class="card wide reveal"><h3>A feed that never feels empty</h3><p>Thumblet streams games to you as you swipe and prepares upcoming games when it can, helping you move smoothly from one to the next. Found a favourite? It is always one tap away in your library.</p></article>
-    <article class="card reveal"><h3>Your bests, kept</h3><p>Every game remembers your personal best, so the rival you are really chasing is yesterday's you.</p></article>
-    <article class="card reveal"><h3>Medals to earn</h3><p>Play well and collect medals across the collection — small wins that add up.</p></article>
-    <article class="card reveal"><h3>Search the shelf</h3><p>Find games by name, genre or keyword in moments.</p></article>
-    <article class="card reveal"><h3>Light &amp; dark</h3><p>Choose Light, Dark or System — bright by day, easy on the eyes at night.</p></article>
-    <article class="card wide reveal"><h3>Made for one hand</h3><p>A thumb-friendly feed designed for one-handed browsing, with rounds you can finish standing in a queue.</p></article>
-  </div>
-</section>
+<section class="end"><div class="wrap">
+<p class="kicker">Thumblet by VHAR Studios</p><h2>Small games.<br>One thumb.</h2>
+<div class="cta"><a class="p" href="mailto:vharstudios@gmail.com">Email us</a><a class="s" href="#games">Explore the games</a></div>
+</div></section>
 
-<section id="faq" class="section alt">
-  <p class="kicker reveal">Questions</p>
-  <h2 class="reveal">Good to know</h2>
-  <div class="faq reveal">
-    <details><summary>What is Thumblet?</summary><p>A feed of small puzzle and arcade games for your phone. Swipe through games, tap to play the one you like, and swipe again whenever you want something new.</p></details>
-    <details><summary>When can I get it?</summary><p>Thumblet is in development and coming soon. This page will carry the download links the moment it launches.</p></details>
-    <details><summary>Do I need an account?</summary><p>You can jump in and play as a guest — no account needed to start.</p></details>
-    <details><summary>Can I play offline?</summary><p>Built-in games work offline. Downloaded games stay on your phone and occasionally need an internet check.</p></details>
-    <details><summary>What ages is Thumblet for?</summary><p>Thumblet is made for ages 13 and up.</p></details>
-    <details><summary>How do I get help?</summary><p>Email us at <a href="mailto:vharstudios@gmail.com">vharstudios@gmail.com</a> or visit the <a href="help.html">Help page</a>.</p></details>
-  </div>
-</section>
-
-<section class="wall" aria-hidden="true"><div class="wall-inner" id="wall"></div><div class="wall-text"><h2>One feed.<br>More to discover.</h2><p>Keep your favourites close, and discover more as the collection changes over time.</p></div></section>
-<section class="cta">
-  <img src="assets/logo.png" alt="" class="cta-logo reveal">
-  <h2 class="reveal">Your next favourite game<br>is one swipe away.</h2>
-  <p class="reveal">Thumblet is coming soon. Questions in the meantime?</p>
-  <a class="btn primary reveal" href="mailto:vharstudios@gmail.com">Email VHAR Studios</a>
-</section>
-</main>
-
-<footer>
-  <div class="foot-inner">
-    <a class="brand" href="index.html"><img src="assets/logo.png" alt="">Thumblet</a>
-    <p>Thumblet by VHAR Studios · Brantford, Ontario, Canada</p>
-    <nav aria-label="Footer"><a href="help.html">Help</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="website-privacy.html">Website Privacy</a></nav>
-    <p class="fine">Ages 13+.</p>
-  </div>
-</footer>
-<a class="to-top" href="#" aria-label="Back to top">↑</a>
-<script src="site.js"></script>
-</body>
-</html>
+<footer><div class="wrap foot">
+<span><strong style="color:#f6f7fa">Thumblet</strong> by VHAR Studios · Brantford, Ontario, Canada</span>
+<span class="fl"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="help.html">Help</a><a href="website-privacy.html">Website Privacy</a></span>
+<span>In development — coming soon</span>
+</div></footer>
+<script src="site.js"></script></body></html>
